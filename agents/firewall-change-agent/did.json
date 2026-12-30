@@ -1,0 +1,20 @@
+{
+  "id": "did:web:mdrco.aap-lab.jodywhitlow.com:agents:firewall-change-agent",
+  "verificationMethod": [
+    {
+      "id": "did:web:mdrco.aap-lab.jodywhitlow.com:agents:firewall-change-agent#key-1",
+      "type": "JsonWebKey",
+      "controller": "did:web:mdrco.aap-lab.jodywhitlow.com:agents:firewall-change-agent",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "AanYohpGHVT-nNYllgnXAjA3b3zcAZIA7AIOCOntAcE",
+        "y": "hGMOvdr7J95dlcgl7Pi292uvFQQrmQ5C03rCiLsD1iY"
+      }
+    }
+  ],
+  "assertionMethod": [
+    "did:web:mdrco.aap-lab.jodywhitlow.com:agents:firewall-change-agent#key-1",
+    "did:web:mdrco.aap-lab.jodywhitlow.com:instance#key-1"
+  ]
+}
