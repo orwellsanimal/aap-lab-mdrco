@@ -1,0 +1,19 @@
+{
+  "id": "did:web:mdrco.aap-lab.jodywhitlow.com:instance",
+  "verificationMethod": [
+    {
+      "id": "did:web:mdrco.aap-lab.jodywhitlow.com:instance#key-1",
+      "type": "JsonWebKey",
+      "controller": "did:web:mdrco.aap-lab.jodywhitlow.com:instance",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "aNPjXobM_-JFMGZnyNpqekqeaL8coVhaBRctRJ8zIqY",
+        "y": "4VtOXDvs0HZbM9H06O9yx8kOrPR8OTU9gPP0Lv8KUTc"
+      }
+    }
+  ],
+  "assertionMethod": [
+    "did:web:mdrco.aap-lab.jodywhitlow.com:instance#key-1"
+  ]
+}
