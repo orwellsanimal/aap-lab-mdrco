@@ -8,8 +8,8 @@
       "publicKeyJwk": {
         "kty": "EC",
         "crv": "P-256",
-        "x": "aNPjXobM_-JFMGZnyNpqekqeaL8coVhaBRctRJ8zIqY",
-        "y": "4VtOXDvs0HZbM9H06O9yx8kOrPR8OTU9gPP0Lv8KUTc"
+        "x": "Yb0bKRPyrcF1xJEv9PYsZ-ItWGXt7Y69bu2c7i__I-4",
+        "y": "UfzVVmf2HH4m9CnkFm4F2ofuWi38Kqns5s9kc43iEUI"
       }
     }
   ],
